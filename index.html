@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Resume Builder</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <h1>AI Resume Builder</h1>
+
+    <div class="form">
+      <input type="text" id="name" placeholder="Full Name" />
+      <input type="text" id="email" placeholder="Email" />
+      <input type="text" id="phone" placeholder="Phone" />
+      <input type="text" id="education" placeholder="Education" />
+      <input type="text" id="skills" placeholder="Skills (comma separated)" />
+      <textarea id="objective" placeholder="Career Objective (AI will enhance it)"></textarea>
+
+      <button onclick="generateResume()">Generate Resume</button>
+      <button onclick="downloadPDF()">Download PDF</button>
+    </div>
+
+    <div class="preview" id="preview">
+      <h2>Resume Preview</h2>
+      <p id="previewText"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
